@@ -1,0 +1,1 @@
+{"timestamp": "2025-08-26T03:59:40.649127", "remote_addr": "127.0.0.1", "path": "/license/verify", "method": "POST", "payload": {"license_key": "c8986e35-97c1-4908-8a1b-00e631f0d0173", "content": "abc"}, "outcome": "not_found"}
